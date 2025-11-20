@@ -1,0 +1,157 @@
+[
+  {
+    "id": "1",
+    "name": "Safe Steps Transitional Housing",
+    "provider": "Study County Youth Support Center",
+    "category": "Housing",
+    "tags": [
+      "youth",
+      "foster-care alumni",
+      "18-24"
+    ],
+    "description": "Short-term, stable housing with on-site case management for young adults who have been in foster care.",
+    "services_offered": [
+      "Furnished shared apartments",
+      "On-site case management",
+      "Weekly life-skills groups",
+      "Support with benefits and IDs"
+    ],
+    "eligibility_summary": "Ages 18\u201324, former foster-care involvement, currently living in the study county.",
+    "eligibility_details": "Participants must be 18\u201324, have a history of foster-care involvement, and be able to live safely in a shared apartment. Income is not required. A simple intake meeting is used to confirm eligibility.",
+    "age_min": 18,
+    "age_max": 24,
+    "for_foster_alumni": true,
+    "location": {
+      "address_line1": "123 Hope Street",
+      "address_line2": "",
+      "city": "Study City",
+      "state": "SC",
+      "zip": "00001",
+      "latitude": 26.5,
+      "longitude": -80.1
+    },
+    "contact": {
+      "phone": "555-0101",
+      "email": "safesteps@example.org",
+      "website_url": "https://example.org/safe-steps"
+    },
+    "hours": "Intake Monday\u2013Thursday, 9:00 a.m.\u20134:00 p.m. Call for after-hours emergencies.",
+    "cost": {
+      "type": "Free",
+      "details": "No program fees. Residents contribute 30% of income once employed."
+    },
+    "documentation_required": [
+      "Photo ID (if available)",
+      "Any foster-care or court paperwork (if available)"
+    ],
+    "accessibility_features": [
+      "Wheelchair accessible units",
+      "On-site laundry",
+      "Staff can provide information in English and Spanish"
+    ],
+    "last_verified": "2025-01-15",
+    "is_emergency": false,
+    "notes_for_providers": "Best fit for youth who can live semi-independently. Staff can collaborate with DCFS workers on transition plans."
+  },
+  {
+    "id": "2",
+    "name": "Calm Minds Counseling Collective",
+    "provider": "Calm Minds Counseling Collective",
+    "category": "Mental Health",
+    "tags": [
+      "youth",
+      "LGBTQ+",
+      "trauma",
+      "telehealth"
+    ],
+    "description": "Individual and group counseling for young adults, with clinicians trained in trauma-informed and culturally responsive care.",
+    "services_offered": [
+      "Individual therapy (in-person and telehealth)",
+      "Small group sessions for young adults",
+      "Coordination with primary care or psychiatry"
+    ],
+    "eligibility_summary": "Ages 18\u201330, living in the study county. Medicaid and some private insurance accepted; limited free slots.",
+    "eligibility_details": "Open to young adults 18\u201330 who live in the study county. Medicaid, some private plans, and limited sliding-scale spots are available. No referral required.",
+    "age_min": 18,
+    "age_max": 30,
+    "for_foster_alumni": false,
+    "location": {
+      "address_line1": "200 Center Avenue, Suite 400",
+      "address_line2": "",
+      "city": "Study City",
+      "state": "SC",
+      "zip": "00002",
+      "latitude": 26.51,
+      "longitude": -80.08
+    },
+    "contact": {
+      "phone": "555-0120",
+      "email": "hello@calmminds.org",
+      "website_url": "https://example.org/calm-minds"
+    },
+    "hours": "Monday\u2013Friday, 9:00 a.m.\u20137:00 p.m.; some Saturday appointments.",
+    "cost": {
+      "type": "Sliding scale",
+      "details": "Many clients pay with Medicaid. Sliding scale based on income is available; ask during intake."
+    },
+    "documentation_required": [
+      "Photo ID (if available)",
+      "Insurance card (if available)"
+    ],
+    "accessibility_features": [
+      "Wheelchair accessible office",
+      "Quiet waiting area",
+      "Telehealth available for those with limited transportation"
+    ],
+    "last_verified": "2025-01-10",
+    "is_emergency": false,
+    "notes_for_providers": "Clinicians familiar with DCFS and child welfare history. Can provide letters for school or work with client consent."
+  },
+  {
+    "id": "3",
+    "name": "Study County Youth Navigation Line",
+    "provider": "Department of Children and Family Services (DCFS)",
+    "category": "Life Skills",
+    "tags": [
+      "foster-care alumni",
+      "navigation",
+      "phone"
+    ],
+    "description": "Phone line where young people can talk with a navigator about housing, school, work, benefits, and general questions.",
+    "services_offered": [
+      "Information and referrals",
+      "Warm handoffs to local programs",
+      "Help understanding paperwork and options"
+    ],
+    "eligibility_summary": "Young people 16+ with current or past involvement in DCFS in the study county.",
+    "eligibility_details": "Focused on youth and young adults 16+ who have current or prior involvement with DCFS in the study county. Caregivers and providers may also call with consent.",
+    "age_min": 16,
+    "age_max": null,
+    "for_foster_alumni": true,
+    "location": {
+      "address_line1": "Phone and virtual only",
+      "address_line2": "",
+      "city": "Study City",
+      "state": "SC",
+      "zip": "00003"
+    },
+    "contact": {
+      "phone": "555-0110",
+      "email": "navigator@dcfs-example.gov",
+      "website_url": "https://example.gov/youth-navigation"
+    },
+    "hours": "Monday\u2013Friday, 9:00 a.m.\u20136:00 p.m.; voicemail after hours.",
+    "cost": {
+      "type": "Free",
+      "details": "Free for youth and young adults."
+    },
+    "documentation_required": [],
+    "accessibility_features": [
+      "Phone-based service",
+      "Staff can use phone interpreter for many languages"
+    ],
+    "last_verified": "2025-01-05",
+    "is_emergency": false,
+    "notes_for_providers": "Navigation line staff can participate in case staffings with youth permission."
+  }
+]
